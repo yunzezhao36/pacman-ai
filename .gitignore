@@ -1,0 +1,10 @@
+# 编译产物
+build/
+bin/
+
+# macOS
+.DS_Store
+
+# 编辑器
+.vscode/*
+!.vscode/settings.json
